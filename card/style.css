@@ -1,0 +1,111 @@
+body{
+    background-image: url('img.jpg');
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height:100vh;
+}
+.card{
+    width:400px;
+    height:530px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgb(0,0,0,0,1);
+}
+h2{
+    padding-left: 30px;
+    font-size: 50px;
+}
+p{
+    font-size: 15px;
+     padding-left: 30px;
+     margin-top:-30px;
+     font-family: sans-serif;
+}
+ .card a {
+      display: inline-block;
+      text-decoration: underline;
+      color:rgb(15, 117, 109);
+      font-size: 15px;
+      cursor: pointer;
+      padding-right: 10px;
+    }
+    label{
+        padding-left: 25px;
+        font-family: sans-serif;
+        font-weight: bold;
+        font-size: 15px;
+    }
+    input{
+        width:90%;
+        padding: 7px 7px;
+        margin-left: 5px;
+        padding-bottom: 10px;
+
+    }
+
+  h4{
+    padding-left: 320px;
+     color:rgb(19, 126, 117);
+  }
+  i{
+     color:rgb(22, 145, 134);
+  }
+  .remember-me{
+  display: flex;
+  align-items: center;
+  gap: 6px;          /* checkbox aur text ke darmiyān chhoti si jaga */
+  cursor: pointer;   /* hover pe pointer bane */
+  user-select: none; /* text select na ho jab click kare */
+  margin: 12px 0;
+}
+
+/* asli <input> ko chhupa dete hain (bas tab focus ke liye rehne dete) */
+.remember-me input{
+  /* screen‑reader friendly tarīqa */
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* yeh humārā custom square box */
+.custom-box{
+  width: 16px;
+  height: 16px;
+  border: 2px solid #555;
+  border-radius: 3px;      
+  box-sizing: border-box;
+  transition: background 0.15s ease;
+}  
+
+/* jab input checked ho to tick/colour dikhao */
+ .remember-me input:checked + .custom-box{
+  background: #0d6efd;     
+  border-color: #0d6efd;
+} 
+
+/* chhota tick mark (pseudo‑element) */
+.remember-me input:checked + .custom-box::after{
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0px;
+  width: 4px;
+  height: 8px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+} 
+button{
+    border-radius: 20px;
+    background-color:rgb(67, 192, 182);
+    font-size: 15px;
+    padding: 10px 30px;
+    color:white;
+    font-weight: bold;
+    margin-left: 25px;
+}
+a{
+    padding-left: 15px;
+}

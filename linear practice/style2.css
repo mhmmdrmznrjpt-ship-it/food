@@ -1,0 +1,47 @@
+
+h1{
+    color:white;
+    text-align: center;
+}
+i{
+    color:yellow;
+    width: 50px;
+    height: 50px; 
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color:black;
+  margin: 0;
+}
+
+.pizza {
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #f5c16c 0% 16.66%,       /* cheese slice */
+    #c1440e 16.66% 33.33%,   /* pepperoni slice */
+    #f5c16c 33.33% 50%,      
+    #c1440e 50% 66.66%,      
+    #f5c16c 66.66% 83.33%,   
+    #c1440e 83.33% 100%      
+  );
+  box-shadow: inset 0 0 10px #a0522d, 0 0 20px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+/* Optional: Add crust */
+.pizza::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  border-radius: 50%;
+  background: #ffcc80;
+  z-index: -1;
+}

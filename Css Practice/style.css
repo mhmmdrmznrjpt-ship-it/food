@@ -1,0 +1,24 @@
+h4{
+    color:rgb(165, 99, 13);
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+}
+h1{
+    color: rgb(165, 99, 13);
+    text-align: center;
+    font-size: 50px;
+    word-spacing: 5px;
+     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+p{
+    color:rgb(184, 129, 58);
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+}
+button{
+    color:rgb(206, 137, 48);
+    border-radius: 15px;
+    padding: 10px 10px;
+}

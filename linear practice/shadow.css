@@ -1,0 +1,28 @@
+body {
+      background-color: pink;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .shadow-box {
+      width: 300px;
+      height:300px;
+      padding: 20px;
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 8px 35px red;
+      text-align: center;
+      margin-left:40px;
+      font-size: 15px;
+      line-height: 40px;
+      text-decoration: bold;
+    }
+    h2{
+        font-size: 50px;
+        margin-left: 40px;
+    }
+

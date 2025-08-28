@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Music</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background-color:rgba(214, 122, 9, 0.966);
+      color: white;
+    }
+    header {
+      background-color:#332902e1;
+      padding: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    header input[type="text"] {
+      padding: 0.5rem;
+      border-radius: 5px;
+      border: none;
+    }
+    nav {
+      background-color:rgb(165, 94, 2);
+      padding: 0.5rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: rgb(250, 244, 244);
+      text-decoration: none;
+      font-weight: bold;
+    }
+    /* Hero Section */
+    .hero {
+      background-color: #5C3D00;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .hero a {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 25px;
+      background-color: orange;
+      color: black;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      padding: 2rem;
+    }
+    .card {
+      background-color:rgb(241, 172, 88);
+      border-radius: 10px;
+      padding: 1rem;
+      width: 300px;
+      text-align: center;
+    }
+    .card iframe {
+      width: 100%;
+      height: 180px;
+      border: none;
+      border-radius: 10px;
+    }
+    h3{
+        color:black;
+        font-size: 25px;
+    }
+    .download {
+      margin-top: 1rem;
+      background-color:rgba(233, 135, 15, 0.966);
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    footer {
+      background-color: rgba(240, 164, 72, 0.966);
+      text-align: center;
+      padding: 1rem;
+      color: black;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+    a:hover{
+      color:black;
+      cursor: pointer;
+    }
+    .download:hover{
+      background-color: white;
+      color:black;
+    }
+    @media (max-width: 768px) {
+      header, nav {
+        flex-direction: column;
+        align-items: center;
+      }
+      .card {
+        width: 90%;
+      }
+    }
+    @media (max-width: 480px) {
+      nav {
+        font-size: 0.9rem;
+        gap: 1rem;
+      }
+      header input[type="text"] {
+        width: 90%;
+        margin-top: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>
+      <span style="color: #ffcc00;"></span> My Novels
+    </h1>
+    <input type="text" placeholder="Search novel...">
+  </header>
+
+  <nav>
+    <a href="#">Live</a>
+    <a href="#">Pdf</a>
+    <a href="#">Video</a>
+    <a href="#">Download</a>
+  </nav>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>خوش آمدید</h1>
+    <p>ہمارے اردو ناول کلیکشن میں خوش آمدید۔ یہاں آپ کو مشہور اردو ناولز جیسے پیری کامل، الف اور جنت کے پتے ملیں گے، بالکل مفت۔</p>
+    <a href="#novels">ابھی دریافت کریں</a>
+  </section>
+
+  <div class="container">
+    <div class="card">
+       <img src="image.jpeg" alt="">
+      <h3>پیری کامل ناول</h3>
+      <button class="download">Download</button>
+    </div>
+    <div class="card">
+     <img src="images (4).jpeg" alt="">
+      <h3>الف ناول</h3>
+      <button class="download">Download</button>
+    </div>
+    <div class="card">
+      <img class="ali" src="image 1.jpg" alt="" width="200px" height="220">
+      <h3>جنت کے پتے ناول</h3>
+      <button class="download">Download</button>
+    </div>
+  </div>
+  <footer>
+    © 2025 My Novels. All rights reserved.
+  </footer>
+</body>
+</html>

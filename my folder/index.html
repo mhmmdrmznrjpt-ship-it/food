@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fast Foodie</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Fast <span>Foodie</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">&#9776;</div>
+  </nav>
+       <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-text">
+      <h1>Welcome to <span>Fast Foodie</span></h1>
+      <p>Your hunger, our delicious mission 🍔🍕🍟</p>
+        <a class="btn" href="order.html">Oredr-Now</a>
+    </div>
+  </header>
+
+  <!-- Featured Items -->
+  <section class="featured">
+    <h2>Our Popular Items</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="pizza.jpg" alt="Pizza" height="170px">
+        <h3>Cheesy Pizza</h3>
+        <p>Loaded with cheese, fresh veggies & love ❤️</p>
+      </div>
+      <div class="card">
+        <img src="img7.jpg" alt="Burger">
+        <h3>Hot Fish</h3>
+        <p>Juicy beef patty with fresh lettuce & sauces 🍔</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=600" alt="Chicken">
+        <h3>Grilled Chicken</h3>
+        <p>Tender chicken grilled to the perfection 🍗</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specials -->
+  <section class="specials">
+    <h2>Today’s Specials</h2>
+    <p>Don’t miss out on our chef’s handpicked dishes!</p>
+    <div class="special-box">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800" alt="Special Pizza">
+      <div>
+        <h3>Hot & Spicy Pizza</h3>
+        <p>Extra spicy with double cheese & crispy crust. Only today at 20% OFF!</p> <br> 
+        <a href="#" class="btn">Grab Offer</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="reviews">
+      <div class="review">
+        <p>“Best pizza I’ve ever had! Totally worth it.”</p>
+        <h4>- Sarah</h4>
+      </div>
+      <div class="review">
+        <p>“The burger was so juicy and full of flavors!”</p>
+        <h4>- Ahmed</h4>
+      </div>
+      <div class="review">
+        <p>“Fast delivery and amazing taste. Highly recommended!”</p>
+        <h4>- Ayesha</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Fast Foodie | All Rights Reserved</p>
+    <div class="socials">
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a> | 
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+</body>
+</html>

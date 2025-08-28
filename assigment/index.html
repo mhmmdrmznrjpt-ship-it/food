@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Foodie Feast</title>
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+body{
+  font-family:'Segoe UI',sans-serif;
+}
+
+/* Navbar */
+header{
+  background:rgba(255,99,71,0.95);
+  padding:15px 40px;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo{
+  font-size:26px;
+  font-weight:bold;
+  color:white;
+}
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+nav ul li a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  padding:8px 14px;
+  border-radius:5px;
+}
+nav ul li a:hover{
+  background:white;
+  color:#ff6347;
+}
+
+/* Home Section */
+#home{
+  background-image: url('pizza.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  color:white;
+  text-align:center;
+  text-shadow:2px 2px 8px black;
+}
+#home h1{
+  font-size:3.5rem;
+  margin-bottom:15px;
+}
+#home p{
+  font-size:1.3rem;
+  margin-bottom:20px;
+}
+.btn{
+  background:#ff6347;
+  padding:12px 25px;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:5px;
+}
+.btn:hover{
+  background:white;
+  color:#ff6347;
+}
+
+/* About Section */
+#about{
+  background:black;
+  padding:60px 40px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:40px;
+}
+.about-img{
+  flex:1 1 400px;
+}
+.about-img img{
+  width:100%;
+  border-radius:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+.about-text{
+  flex:1 1 400px;
+}
+.about-text h2{
+  color:#ff6347;
+  font-size:2.5rem;
+  margin-bottom:20px;
+}
+.about-text p{
+  font-size:1.1rem;
+  line-height:1.6;
+  color:#444;
+}
+
+/* Blog Section */
+#blog{
+  background:#fff;
+  padding:60px 40px;
+  text-align:center;
+}
+#blog h2{
+  font-size:2.5rem;
+  margin-bottom:40px;
+  color:#ff6347;
+}
+.blog-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.card{
+  background:black;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  text-align:left;
+}
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+.card-content{
+  padding:15px;
+}
+.card-content h3{
+  color:#ff6347;
+  margin-bottom:10px;
+}
+.card-content p{
+  font-size:0.95rem;
+  color:#555;
+}
+
+/* Contact Section */
+#contact{
+  background:black;
+  padding:60px 40px;
+}
+#contact h2{
+  text-align:center;
+  font-size:2.5rem;
+  color:#ff6347;
+  margin-bottom:30px;
+}
+form{
+  max-width:500px;
+  margin:auto;
+}
+form input, form textarea{
+  width:100%;
+  padding:10px;
+  margin-bottom:15px;
+  border:none;
+  border-radius:5px;
+  outline:none;
+}
+form button{
+  background:#ff6347;
+  color:white;
+  padding:12px 20px;
+  border:none;
+  border-radius:5px;
+  font-weight:bold;
+  cursor:pointer;
+}
+form button:hover{
+  background:#e44b34;
+}
+
+/* Footer */
+footer{
+  background:#ff6347;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <div class="logo">🍽️ Foodie Feast</div>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Home -->
+<section id="home">
+  <h1>Welcome to Foodie Feast</h1>
+  <p>Where taste meets perfection</p>
+  <a href="#blog" class="btn">Explore Our Menu</a>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="about-img">
+    <img src="https://source.unsplash.com/600x400/?chef,kitchen" alt="Our Chefs">
+  </div>
+  <div class="about-text">
+    <h2>About Us</h2>
+    <p>At Foodie Feast, we pride ourselves on delivering culinary excellence with every dish. Our expert chefs craft meals with the freshest ingredients, blending traditional recipes with modern flavors. Whether you're craving comfort food or gourmet creations, we bring the taste of happiness right to your table.</p>
+  </div>
+</section>
+
+<!-- Blog -->
+<section id="blog">
+  <h2>Our Blog</h2>
+  <div class="blog-grid">
+    <div class="card"><img src="https://source.unsplash.com/400x300/?pizza" alt=""><div class="card-content"><h3>Top Pizza Toppings</h3><p>Discover the world's most loved pizza flavors.</p></div></div>
+    <div class="card"><img src="https://source.unsplash.com/400x300/?burger" alt=""><div class="card-content"><h3>Juicy Burger Recipes</h3><p>Make the best burgers at home with our tips.</p></div></div>
+    <div class="card"><img src="https://source.unsplash.com/400x300/?pasta" alt=""><div class="card-content"><h3>Pasta Perfection</h3><p>Explore creamy and spicy pasta variations.</p></div></div>
+    <div class="card"><img src="https://source.unsplash.com/400x300/?dessert" alt=""><div class="card-content"><h3>Sweet Treats</h3><p>Desserts that make your heart melt.</p></div></div>
+    <div class="card"><img src="https://source.unsplash.com/400x300/?salad" alt=""><div class="card-content"><h3>Healthy Salads</h3><p>Fresh and crunchy salad ideas for every meal.</p></div></div>
+    <div class="card"><img src="https://source.unsplash.com/400x300/?coffee" alt=""><div class="card-content"><h3>Coffee Lovers</h3><p>Brew the perfect cup with our guide.</p></div></div>
+    <div class="card"><img src="https://source.unsplash.com/400x300/?sandwich" alt=""><div class="card-content"><h3>Perfect Sandwiches</h3><p>Stack up flavors in every bite.</p></div></div>
+    <div class="card"><img src="https://source.unsplash.com/400x300/?seafood" alt=""><div class="card-content"><h3>Seafood Specials</h3><p>Fresh catches and exotic flavors await.</p></div></div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  &copy; 2025 Foodie Feast. All rights reserved.
+</footer>
+
+</body>
+</html>
+
+

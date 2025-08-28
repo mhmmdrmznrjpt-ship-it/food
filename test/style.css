@@ -1,0 +1,137 @@
+body{
+    background-color:rgb(247, 197, 137);
+}
+nav{
+    background-color: white;
+    padding:1rem;
+}
+.logo span{
+    color:black;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    display: inline;
+}
+nav ul li a{
+    color:black;
+    text-decoration: none;
+    display: inline;
+    font-family:  'poppins',sans-serif;
+    letter-spacing: 1.5;
+    padding:50px;
+}
+nav a:hover{
+    cursor: pointer;
+    color: #ff6b00;
+    font-weight: bold;
+}
+p{
+    color:#ff6b00;
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: 90px;
+}
+h1{
+     margin-left: 40px;
+     font-size: 50px;
+     color:rgb(18, 18, 88)
+}
+span{
+     margin-left: 40px;
+     font-size: 15px;
+}
+button{
+    background-color: #ff6b00;
+    color:white;
+    padding: 10px;
+    border-radius: 5px;
+     margin-left: 40px;
+     border:none;
+}
+button:hover{
+    cursor: pointer;
+    background-color: white;
+    color:black;
+}
+i{
+    color:red;
+}
+img{
+    margin-left: 50%;
+    margin-top: -40%;
+}
+h3{
+    padding-top: 20px;
+}
+.container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      padding: 2rem;
+    }
+.card{
+    background-color: white;
+    border-radius: 10px;
+    padding:1rem;
+    text-align: center;
+    width: 250px;
+    height:200px;
+}
+.card{
+  background-image: url("air.jpg");
+  background-repeat: no-repeat;
+}
+.card1{
+     background-color: white;
+    border-radius: 10px;
+    padding:1rem;
+    text-align: center;
+    width: 250px;
+    height:200px;
+    background-image: url("events.png");
+}
+.card2{
+     background-color: white;
+    border-radius: 10px;
+    padding:1rem;
+    text-align: center;
+    width: 250px;
+    height:200px;
+    background-image: url("custo.webp");
+}
+.card3{
+     background-color: white;
+    border-radius: 10px;
+    padding:1rem;
+    text-align: center;
+    width: 250px;
+    height:200px;
+    background-image:url("flights.jpeg") ;
+}
+.card:hover {
+   cursor: pointer;
+ box-shadow: 0 8px 35px #ff6b00;
+}
+.card1:hover{
+    cursor: pointer;
+ box-shadow: 0 8px 35px #ff6b00;
+}
+.card2:hover{
+    cursor: pointer;
+ box-shadow: 0 8px 35px #ff6b00;
+}
+.card3:hover{
+    cursor: pointer;
+ box-shadow: 0 8px 35px #ff6b00;
+}

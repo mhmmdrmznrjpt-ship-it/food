@@ -1,0 +1,26 @@
+body{
+    background-color: black;
+}
+h1{
+    color:white;
+    text-align: center;
+}
+.sun{
+    width:350px;
+    height:350px;
+    border-radius: 50%;
+    background:radial-gradient(circle, #fff700 0%, #fcb900 40%, #ff6600 80%);
+    box-shadow: 0 0 60px #ffaf02;
+    margin: 50px auto;
+    margin-left:690px;
+}
+.moon{
+    width:350px;
+    height:350px;
+    border-radius: 50%;
+    background:radial-gradient(circle,#ffffff 0%, #ccc 30%, #999 60%, #666 100%);
+    box-shadow: 0 0 40px #fffdfd;
+    margin: 50px auto;
+    margin-top:-390px;
+    margin-left: 300px;
+}
